@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autotrade",
+  "version": "2.3.7",
+  "mixins": ["autotrade.mixins.json"],
+  "name": "Hades Client",
+  "environment": "client",
+  "entrypoints": { "client": ["vn.autotrade.AutoTradeMod"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
