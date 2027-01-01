@@ -1,0 +1,11 @@
+name: DummyArena
+version: 1.0.0
+main: com.example.dummyarena.ArenaPlugin
+api-version: '1.21'
+commands:
+  arena:
+    description: Phòng tập PvP với training dummy
+    usage: /arena <set|start|stop|stats>
+permissions:
+  dummyarena.admin:
+    default: op
